@@ -1,0 +1,3 @@
+# Allow-list for scripts/check-docs.sh.
+# One token per line; lines starting with # are ignored.
+# Only add entries for legitimate technical uses (e.g. a proper noun).
