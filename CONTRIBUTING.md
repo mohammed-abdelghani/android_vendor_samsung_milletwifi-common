@@ -7,7 +7,7 @@
 
 ## How to contribute
 
-Submit changes as pull requests to the GitHub repository (`github.com/mohammed-abdelghani/android_vendor_samsung_milletwifi-common`), targeting `v1-r`.
+Submit changes as pull requests to the GitHub repository (`github.com/mohammed-abdelghani/android_vendor_samsung_milletwifi-common`), targeting `v1-q`.
 
 ## Change guidelines
 
@@ -29,7 +29,7 @@ Follow the existing history: short imperative subjects.
 
 ## كيفية المساهمة
 
-قدّم التغييرات كطلبات سحب إلى مستودع GitHub (`github.com/mohammed-abdelghani/android_vendor_samsung_milletwifi-common`) مستهدفًا `v1-r`.
+قدّم التغييرات كطلبات سحب إلى مستودع GitHub (`github.com/mohammed-abdelghani/android_vendor_samsung_milletwifi-common`) مستهدفًا `v1-q`.
 
 ## إرشادات التغيير
 
