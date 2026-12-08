@@ -36,14 +36,10 @@ Contents:
 
 ## Architecture
 
-```
-+---------------------------+     common extract-files/  +------------------------------+
-| stock ROM or device (adb) | --> setup-makefiles.sh --> | vendor/samsung/              |
-| (Samsung common blobs)    |     (this repository)      | milletwifi-common/           |
-+---------------------------+                           | BoardConfigVendor.mk,        |
-                                                        | milletwifi-common-vendor.mk, |
-                                                        | blobs                        |
-                                                        +------------------------------+
+```mermaid
+flowchart LR
+    SRC["stock ROM or device (adb)<br/>Samsung common blobs"] --> EX["common extract-files.sh /<br/>setup-makefiles.sh (this repository)"]
+    EX --> OUT["vendor/samsung/milletwifi-common/<br/>BoardConfigVendor.mk,<br/>milletwifi-common-vendor.mk, blobs"]
 ```
 
 ## Devices
