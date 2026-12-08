@@ -7,7 +7,7 @@
 
 ## How to contribute
 
-Submit changes as pull requests to the GitHub repository (`github.com/mohammed-abdelghani/android_vendor_samsung_milletwifi-common`), targeting `lineage-18.1`.
+Submit changes as pull requests to the GitHub repository (`github.com/mohammed-abdelghani/android_vendor_samsung_milletwifi-common`), targeting `main`.
 
 ## Change guidelines
 
@@ -29,7 +29,7 @@ Follow the existing history: short imperative subjects.
 
 ## كيفية المساهمة
 
-قدّم التغييرات كطلبات سحب إلى مستودع GitHub (`github.com/mohammed-abdelghani/android_vendor_samsung_milletwifi-common`) مستهدفًا `lineage-18.1`.
+قدّم التغييرات كطلبات سحب إلى مستودع GitHub (`github.com/mohammed-abdelghani/android_vendor_samsung_milletwifi-common`) مستهدفًا `main`.
 
 ## إرشادات التغيير
 
